@@ -1,0 +1,23 @@
+# Dart
+.dart_tool/
+.packages
+pubspec.lock
+build/
+*.dart.tool
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+logs_backup.txt
+logs.txt
+
+# Binary data
+data.bin
+
+# OS
+.DS_Store
+Thumbs.db
